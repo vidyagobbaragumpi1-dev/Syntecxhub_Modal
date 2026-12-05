@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Connect | Modal Popup</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript File -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">Connect<span>.</span></a>
+
+        <button class="nav-button" id="openModal">
+            Contact Us <span>↗</span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="hero">
+        <div class="hero-content">
+
+            <span class="eyebrow">LET'S CONNECT</span>
+
+            <h1>
+                Great things<br>
+                start with a <span>conversation.</span>
+            </h1>
+
+            <p>
+                Have a question, an idea, or a project in mind?
+                We'd love to hear from you. Let's make something
+                meaningful together.
+            </p>
+
+            <button class="primary-button" id="openModalMain">
+                Get in Touch <span>→</span>
+            </button>
+
+            <div class="hero-note">
+                <span class="status-dot"></span>
+                We're happy to hear from you
+            </div>
+
+        </div>
+
+        <div class="visual-card">
+            <div class="visual-icon">✦</div>
+
+            <span class="visual-label">YOUR NEXT IDEA</span>
+
+            <h2>Let's make it happen.</h2>
+
+            <p>
+                Every great project begins with a simple conversation.
+            </p>
+
+            <div class="visual-decoration decoration-one"></div>
+            <div class="visual-decoration decoration-two"></div>
+        </div>
+    </main>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modalOverlay" hidden>
+
+        <!-- Modal Window -->
+        <section
+            class="modal"
+            id="contactModal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+        >
+
+            <button
+                class="close-button"
+                id="closeModal"
+                type="button"
+                aria-label="Close contact form"
+            >
+                &times;
+            </button>
+
+            <div class="modal-icon">✉</div>
+
+            <span class="modal-eyebrow">GET IN TOUCH</span>
+
+            <h2 id="modalTitle">Let's start a conversation.</h2>
+
+            <p class="modal-description">
+                Fill in the details below and tell us how we can help.
+            </p>
+
+            <!-- Contact Form -->
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                        minlength="2"
+                        maxlength="80"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Tell us a little about your idea..."
+                        required
+                        minlength="5"
+                        maxlength="1000"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Send Message <span>→</span>
+                </button>
+
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+            </form>
+
+            <p class="privacy-note">
+                Your details are used only for this demo interaction.
+            </p>
+
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Connect. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+</body>
+</html>
