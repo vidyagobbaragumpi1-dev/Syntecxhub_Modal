@@ -64,5 +64,6 @@ This is a frontend demonstration project. The contact form displays a confirmati
 ## Author
 
 Vidya Gobbaragumpi
+https://vidyagobbaragumpi1-dev.github.io/Syntecxhub_Modal/
 
 Frontend Development Internship — Syntecxhub
